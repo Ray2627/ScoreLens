@@ -1,0 +1,16 @@
+/checkpoints/
+/outputs/
+/.venv/
+__pycache__/
+*.py[cod]
+*.safetensors
+
+/data/**
+!/data/README.md
+!/data/README.zh.md
+!/data/prepare.py
+!/data/splits/
+!/data/splits/flickr_aes_test.json
+!/data/splits/kadid.json
+!/data/splits/koniq.json
+!/data/splits/spaq.json

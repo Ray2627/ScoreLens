@@ -1,0 +1,10 @@
+torch==2.13.0
+torchvision==0.28.0
+transformers==5.17.0
+peft==0.21.0
+accelerate==1.15.0
+timm==1.0.30
+safetensors>=0.7,<1
+Pillow>=11
+numpy>=1.26
+tqdm>=4.65
